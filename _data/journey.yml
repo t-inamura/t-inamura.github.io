@@ -1,0 +1,72 @@
+- year: "2000"
+  ja: {"title":"対話を通じて学ぶ","body":"人に聞き返すか、自分で動くか。過去の対話をもとに、その両方を選べるロボットを研究しました。"}
+  en: {"title":"Learning through dialogue","body":"When should a robot ask, and when should it act? A model of past conversations helped it make both decisions."}
+  links: [["RO-MAN 2000","https://doi.org/10.1109/ROMAN.2000.892503"]]
+- year: "2004"
+  ja: {"title":"模倣から記号へ","body":"動きを見ることと生み出すことを共通のモデルで結び、身体の違いを越えて人の動きをまねる仕組みを考えました。"}
+  en: {"title":"From imitation to symbols","body":"We linked recognizing and generating a movement in one model to study how actions can be imitated across different bodies."}
+  links: [["IJRR 2004","https://doi.org/10.1177/0278364904042199"]]
+- year: "2010"
+  ja: {"title":"社会的知能を調べる仮想世界","body":"相手が動けば、見えるものも次の行動も変わります。物理、知覚、対話を一つの環境で扱うSIGVerseの構想と開発を報告しました。"}
+  en: {"title":"A world for studying social intelligence","body":"What one agent does changes what another sees. We described the development of SIGVerse to bring physics, perception and communication into a shared world."}
+  links: [["JRSJ 2010","https://doi.org/10.7210/jrsj.28.407"]]
+- year: "2011"
+  ja: {"title":"現実の人と仮想のロボットをつなぐ","body":"人が仮想ロボットと対話する仕組みをSIGVerse上に構築し、やりとりの中で言葉の意味が生まれる過程を研究する方法を提案しました。"}
+  en: {"title":"Connecting people to virtual robots","body":"We built an interface for people to interact with virtual robots in SIGVerse and proposed using it to study how shared meanings emerge through dialogue."}
+  links: [["JSAI 2011","https://doi.org/10.11517/pjsai.JSAI2011.0_2B2OS22a4"]]
+- year: "2012"
+  ja: {"title":"RoboCup@HomeをVRに持ち込む","body":"実機や会場を長期間確保する難しさから、参加者が仮想の家庭に入ってロボットとやりとりできる没入型シミュレータを開発しました。"}
+  en: {"title":"Bringing RoboCup@Home into VR","body":"Extended studies can tie up physical robots and venues. We developed an immersive simulator where a person could enter a virtual home and interact with a service robot."}
+  links: [["IEEE/SICE SII 2012","https://doi.org/10.1109/SII.2012.6426942"]]
+- year: "2013"
+  ja: {"title":"ジャパンオープンで競技を実施","body":"ロボカップジャパンオープン東京でSIGVerseを使った＠ホームシミュレーション競技を実施。この取り組みで、共同研究者・参加チームとともに人工知能学会賞を受賞しました。"}
+  en: {"title":"A competition at the Japan Open","body":"We ran an @Home simulation competition using SIGVerse at the RoboCup Japan Open in Tokyo. The effort received the Japanese Society for Artificial Intelligence Award."}
+  links: [["NII · Japan Open","https://www.nii.ac.jp/news/award/2013/0510-3.html"]]
+- year: "2014"
+  ja: {"title":"国内大会から世界大会の舞台へ","body":"複数の人が同時に仮想空間に入れる仕組みと競技の枠組みを論文化しました。同年、ロボカップ世界大会でエキシビションマッチを披露しました。"}
+  en: {"title":"From national matches to a world exhibition","body":"We published the framework for multiple users to share a simulated home. An exhibition match at the RoboCup world championship demonstrated the competition format."}
+  links: [["J-SOFT 2014","https://doi.org/10.3156/jsoft.26.698"],["NII · 2014","https://www.nii.ac.jp/about/upload/H26-nii-nenpou.pdf#page=44"]]
+- year: "2015"
+  ja: {"title":"実機を再現するチームが登場","body":"ジャパンオープンの＠ホームシミュレーションリーグでは、SIGVerse上に実機のシミュレーション環境を構築した参加チームの取り組みが大会結果に掲載されました。"}
+  en: {"title":"Teams bring their own robots into simulation","body":"The Japan Open results highlighted a team’s work recreating a physical robot in SIGVerse for the @Home Simulation League. The platform was now being used by competitors to build their own environments."}
+  links: [["RoboCup Japan Open","https://www.robocup-japanopen.org/resulte.html"]]
+- year: "2016"
+  ja: {"title":"仮想空間と実機で場所の名前を学ぶ","body":"SIGVerseと移動ロボットの両方で、人の発話とロボットの位置から場所の名前を学ぶ実験を行いました。学んだ名前は現在地の推定にも役立ちました。"}
+  en: {"title":"Learning place names in simulation and on a robot","body":"In SIGVerse and on a mobile robot, spoken descriptions became clues to location. The robot learned place names and used them to improve localization."}
+  links: [["IEEE TCDS 2016","https://doi.org/10.1109/TCDS.2016.2565542"]]
+- year: "2017"
+  ja: {"title":"ROSとUnityをつなぎ、名古屋世界大会へ","body":"ROSの制御系とUnityの仮想環境を統合しました。ロボカップ名古屋世界大会では、トヨタの生活支援ロボットHSRと人との対話システムにSIGVerseが使われました。"}
+  en: {"title":"ROS, Unity and the Nagoya world championship","body":"We linked ROS control software with Unity. At RoboCup in Nagoya, SIGVerse was used in a system for interaction between people and Toyota’s Human Support Robot (HSR)."}
+  links: [["JSAI 2017","https://doi.org/10.11517/pjsai.JSAI2017.0_4G1OS14a4"],["NII · HSR","https://www.nii.ac.jp/news/release/2018/0123.html"]]
+- year: "2018"
+  ja: {"title":"人が指示する競技と、人を案内する競技","body":"東京で開かれたWorld Robot Summitでは、人の指差しを頼りにロボットが片付ける「Interactive Cleanup」と、ロボットが人に物の運び方を伝える「Human Navigation」を実施しました。"}
+  en: {"title":"Reversing the roles at the World Robot Summit","body":"At the World Robot Summit in Tokyo, a robot followed a human gesture in Interactive Cleanup. In Human Navigation, the roles reversed and a person moved an object under robot guidance."}
+  links: [["World Robot Summit · NII","https://www.nii.ac.jp/news/release/2018/0123.html"],["Frontiers · Case studies","https://doi.org/10.3389/frobt.2021.549360"]]
+- year: "2019"
+  ja: {"title":"競技の記録から案内の質を読む","body":"案内を受けた人の動きとロボットの指示を記録し、第三者に再生映像を評価してもらいました。競技の記録から人の評価を推定する研究につながりました。"}
+  en: {"title":"Using competition logs to assess guidance","body":"We replayed interactions for independent observers. Their judgments gave us a way to test how well robot instructions and human behavior predict the perceived quality of guidance."}
+  links: [["RoboCup Symposium 2019","https://doi.org/10.1007/978-3-030-35699-6_16"]]
+- year: "2020"
+  ja: {"title":"採点を見直し、遠隔競技を構想","body":"競技の得点を人の評価に近づける配点方法を検討しました。同じ年に、実機を輸送せずに離れた場所から参加できるVR競技の構想をNIIで紹介しました。"}
+  en: {"title":"Rethinking scoring and remote participation","body":"We studied how to bring competition scoring closer to human ratings. At NII we also outlined a VR format for teams to compete remotely without shipping robots."}
+  links: [["Advanced Robotics 2020","https://doi.org/10.1080/01691864.2019.1698462"],["NII Open House","https://www.nii.ac.jp/event/upload/C08_oh2020.pdf"]]
+- year: "2021"
+  ja: {"title":"クラウド上で同じ体験を共有する","body":"SIGVerseによる競技実験を論文にまとめました。RoboCup Asia-Pacificでは会場と遠隔地をつなぎ、クラウド上の対話に通信遅延が及ぼす影響を検証しました。"}
+  en: {"title":"Sharing experiments across sites","body":"We published the SIGVerse competition studies. At RoboCup Asia-Pacific, we connected on-site and remote participants to study latency in cloud-based interaction."}
+  links: [["Frontiers in Robotics and AI 2021","https://doi.org/10.3389/frobt.2021.549360"],["RCAP 2021 · Advanced Robotics","https://doi.org/10.1080/01691864.2022.2145235"]]
+- year: "2022"
+  ja: {"title":"アバターの動きと自分らしさ","body":"VRで自分の動きを映すアバターに介入し、動きの違いが「自分らしさ」の感覚にどう影響するかを調べました。"}
+  en: {"title":"A moving sense of self","body":"We changed how an avatar repeated a person’s motions to study how movement contributes to a sense of individuality."}
+  links: [["HAI 2022","https://doi.org/10.1145/3527188.3561916"]]
+- year: "2023"
+  ja: {"title":"成功体験と自己効力感","body":"玉川大学に研究の拠点を移し、VRけん玉で難易度を調整しながら、成功体験が「次もできそうだ」という感覚にどうつながるかを調べました。"}
+  en: {"title":"Success and self-efficacy","body":"After moving to Tamagawa University, I used VR kendama to study how difficulty and success shape confidence about the next attempt."}
+  links: [["JSAI 2023","https://doi.org/10.11517/pjsai.JSAI2023.0_3Q5OS19b01"]]
+- year: "2025"
+  ja: {"title":"もう一人の自分と向き合う","body":"JST CRESTのSeMTでは、自分に似た分身が自分と異なる行動を見せることで、本人が習慣を振り返り、次の一歩を選べるかを研究しています。"}
+  en: {"title":"Self-Mirroring Twins","body":"In the JST CREST Self-Mirroring Twins project, we ask whether seeing a counterpart behave differently can prompt reflection and help people choose their next action."}
+  links: [["JST CREST · SeMT","https://self-mirroring-twins.org/en/research/"]]
+- year: "2026"
+  ja: {"title":"難易度の変化をどう受け止めるか","body":"VRで的を打つ運動ゲームを開発し、成績が変わったときに、プレイヤーがその理由を自分の動きと環境のどちらに求めるかを探りました。"}
+  en: {"title":"What does a change in difficulty feel like?","body":"With a VR punching game, we explored how players attribute changes in performance to their own actions or to changes in the environment."}
+  links: [["AHs 2026","https://doi.org/10.1145/3795011.3797410"]]
