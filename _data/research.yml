@@ -26,9 +26,11 @@ papers:
     authors: "Alessandro Clocchiatti, Agata Marta Soccini, Tetsunari Inamura"
     venue: "Augmented Humans International Conference"
     doi: "10.1145/3795011.3797410"
-    icons: ["glove","target","think"]
-    ja: {"labels":["パンチ","難易度の変化","本人の解釈"],"question":"ゲームが易しくなると、自分の上達だと感じるか。","summary":"VRで的を打つゲームの難しさを動的に変えました。予備実験では、参加者の半数が何らかの変化に気づきながら、その原因を自分自身に求めました。"}
-    en: {"labels":["Punch","Game settings","Attribution"],"question":"Was it my punch or the game?","summary":"We varied the difficulty of a VR punching game. In a pilot study, half the participants noticed changes in the game parameters but attributed them to personal factors."}
+    media:
+      - {"file":"exergame","ja":"プレイヤーの視点。近づいてくる緑の敵をパンチで迎え撃つ。","en":"A player raises a virtual fist to punch an approaching green creature.","source":"AHs 2026 · Fig. 1","paper":true}
+      - {"file":"exergame-back","ja":"同じゲームをアバターの背後から見たところ。","en":"The same game seen from behind the player’s avatar.","source":"AHs 2026 · Fig. 1","paper":true}
+    ja: {"question":"ゲームが易しくなると、自分の上達だと感じるか。","summary":"VRで的を打つゲームの難しさを動的に変えました。予備実験では、参加者の半数が何らかの変化に気づきながら、その原因を自分自身に求めました。"}
+    en: {"question":"Was it my punch or the game?","summary":"We varied the difficulty of a VR punching game. In a pilot study, half the participants noticed changes in the game parameters but attributed them to personal factors."}
   - key: "InamuraKendama2025"
     year: "2025"
     area: "agency"
@@ -37,9 +39,11 @@ papers:
     authors: "Tetsunari Inamura, Nanami Takahashi, Kouhei Nagata"
     venue: "Journal of Robotics and Mechatronics"
     doi: "10.20965/jrm.2025.p0614"
-    icons: ["watch","kendama","confidence"]
-    ja: {"labels":["手本を見る","自分で試す","自己効力感"],"question":"けん玉の手本は、どのくらい上手な人がよいか。","summary":"VRけん玉で、手本の上手さや自分で試す順序を変えました。自分より少し上手な人を先に見ることが、次もできそうだという感覚を高める可能性が示されました。"}
-    en: {"labels":["Watch","Try it","Self-efficacy"],"question":"Whose example builds confidence?","summary":"In VR kendama, we varied the skill of the demonstrator and the order of practice. Watching a slightly more skilled person before trying the task showed promise for building self-efficacy."}
+    media:
+      - {"file":"kendama","ja":"ヘッドセットとコントローラーを使ったけん玉の練習と、VR内のけん玉。","en":"The VR kendama setup with a headset and controller, alongside the virtual toy.","source":"JRM 2025 · Fig. 1","license":"by-nd","paper":true}
+      - {"file":"kendama-view","ja":"お手本を見るときの三人称視点と、自分で練習するときの一人称視点。","en":"A third-person view of the demonstration and a first-person view during practice.","source":"JRM 2025 · Fig. 4","license":"by-nd","paper":true}
+    ja: {"question":"けん玉の手本は、どのくらい上手な人がよいか。","summary":"VRけん玉で、手本の上手さや自分で試す順序を変えました。自分より少し上手な人を先に見ることが、次もできそうだという感覚を高める可能性が示されました。"}
+    en: {"question":"Whose example builds confidence?","summary":"In VR kendama, we varied the skill of the demonstrator and the order of practice. Watching a slightly more skilled person before trying the task showed promise for building self-efficacy."}
   - key: "InamuraRetail2025"
     year: "2025"
     area: "hri"
@@ -48,9 +52,11 @@ papers:
     authors: "Tetsunari Inamura, Hiroki Yamada, Kazumi Morinaga, Natsuki Yamanobe, Ryo Hanai, Yukiyasu Domae"
     venue: "Journal of Robotics and Mechatronics"
     doi: "10.20965/jrm.2025.p0478"
-    icons: ["shelf","pair","package"]
-    ja: {"labels":["災害後の店内","人またはAI","安全な回収"],"question":"災害後の店で、誰となら安全に品物を回収できるか。","summary":"VR店舗で危険物を避けながら品物を回収しました。今回の実験では、人同士のペアは人とAIのペアより移動効率が高く、安全な品物を正確に選べました。"}
-    en: {"labels":["Damaged shop","Peer or AI","Safe retrieval"],"question":"Who helps you recover goods safely?","summary":"In a virtual store after a disaster, people had to retrieve safe items and avoid hazards. In this experiment, pairs of people moved more efficiently and selected safe items more accurately than human–AI pairs."}
+    media:
+      - {"file":"retail","ja":"仮想店舗の棚から、アバターの手で缶を取り出す場面。","en":"The user reaches for a can on a store shelf with a virtual hand.","source":"JRM 2025 · VR retail training","paper":true}
+      - {"file":"retail-robot","ja":"同じ品出し作業をロボットのカメラから見たところ。","en":"The robot’s camera view during the picking task.","source":"JRM 2025 · VR retail training","paper":true}
+    ja: {"question":"災害後の店で、誰となら安全に品物を回収できるか。","summary":"VR店舗で危険物を避けながら品物を回収しました。今回の実験では、人同士のペアは人とAIのペアより移動効率が高く、安全な品物を正確に選べました。"}
+    en: {"question":"Who helps you recover goods safely?","summary":"In a virtual store after a disaster, people had to retrieve safe items and avoid hazards. In this experiment, pairs of people moved more efficiently and selected safe items more accurately than human–AI pairs."}
   - key: "Mizuchi2025"
     year: "2025"
     area: "hri"
@@ -59,9 +65,10 @@ papers:
     authors: "Yoshiaki Mizuchi, Tetsunari Inamura"
     venue: "Journal of Robotics and Mechatronics"
     doi: "10.20965/jrm.2025.p0604"
-    icons: ["speak","route","rating"]
-    ja: {"labels":["ロボットの案内","人の行動","対話の評価"],"question":"作業を終えれば、よい案内だったと言えるか。","summary":"生活支援ロボットが作業手順を教えたり、エラー時に助けを求めたりする場面を取り上げました。複数の事例から、案内の質を人の立場で評価する難しさを整理しました。"}
-    en: {"labels":["Instructions","Human actions","Quality"],"question":"Does finishing a task mean the guidance was clear?","summary":"A service robot may teach a procedure or ask for help after an error. We used case studies to examine the difficulties of assessing the quality of that guidance from a person’s perspective."}
+    media:
+      - {"file":"guidance","ja":"仮想のキッチンで、HSRの案内を受けた人が棚に手を伸ばす。","en":"A person reaches toward a kitchen shelf as HSR gives directions in VR.","source":"Human Navigation · Demo 2019"}
+    ja: {"question":"作業を終えれば、よい案内だったと言えるか。","summary":"生活支援ロボットが作業手順を教えたり、エラー時に助けを求めたりする場面を取り上げました。複数の事例から、案内の質を人の立場で評価する難しさを整理しました。"}
+    en: {"question":"Does finishing a task mean the guidance was clear?","summary":"A service robot may teach a procedure or ask for help after an error. We used case studies to examine the difficulties of assessing the quality of that guidance from a person’s perspective."}
   - key: "Inamura2025"
     year: "2025"
     area: "hri"
@@ -70,9 +77,10 @@ papers:
     authors: "Tetsunari Inamura, Hiroyuki Okada"
     venue: "Journal of Robotics and Mechatronics"
     doi: "10.20965/jrm.2025.p0574"
-    icons: ["brain","robot","home"]
-    ja: {"labels":["認知の研究","ロボット","生活支援"],"question":"人の認知を、暮らしを支えるロボットにどう生かすか。","summary":"玉川大学のAIBot研究センターの活動を紹介した特集記事です。認知ロボティクス、人とロボットの協働、日常生活の支援を結び付ける研究を概観します。"}
-    en: {"labels":["Cognition","Robotics","Daily support"],"question":"How does cognitive robotics reach the home?","summary":"This overview of the AIBot Research Center at Tamagawa University connects work on cognitive robotics with human–robot collaboration and assistance in daily life."}
+    media:
+      - {"file":"aibot","ja":"模擬コンビニでのロボット競技と、Next Door with Robotsのメンバー。","en":"Robots in a mock convenience store and members of Next Door with Robots.","source":"JRM 2025 · Graphical abstract","license":"by-nd","paper":true}
+    ja: {"question":"人の認知を、暮らしを支えるロボットにどう生かすか。","summary":"玉川大学のAIBot研究センターの活動を紹介した特集記事です。認知ロボティクス、人とロボットの協働、日常生活の支援を結び付ける研究を概観します。"}
+    en: {"question":"How does cognitive robotics reach the home?","summary":"This overview of the AIBot Research Center at Tamagawa University connects work on cognitive robotics with human–robot collaboration and assistance in daily life."}
   - key: "InamuraTwin2023"
     year: "2023"
     area: "vr"
@@ -81,9 +89,10 @@ papers:
     authors: "Tetsunari Inamura"
     venue: "International Journal of Automation Technology"
     doi: "10.20965/ijat.2023.p0284"
-    icons: ["person","cube","headset"]
-    ja: {"labels":["人のモデル","物のモデル","VRでの体験"],"question":"デジタルツインで「体験」も共有できるか。","summary":"人の状態と、周囲の物やロボットを表すデジタルツインをVRで結び付ける構想です。本人の視点で作業を体験できる環境を、生活支援にどう生かすか論じました。"}
-    en: {"labels":["Human model","Object model","Experience"],"question":"Can a digital twin capture an experience?","summary":"This review proposes linking models of people, objects and robots in VR. It explores how experiencing a task from a first-person perspective could inform the design of assistive robots."}
+    media:
+      - {"file":"twin","ja":"実験用の店舗通路と、同じ売り場を再現した仮想環境。","en":"A physical store aisle and two views of its virtual counterpart.","source":"IJAT 2023 · Fig. 4","license":"by-nd","paper":true}
+    ja: {"question":"デジタルツインで「体験」も共有できるか。","summary":"人の状態と、周囲の物やロボットを表すデジタルツインをVRで結び付ける構想です。本人の視点で作業を体験できる環境を、生活支援にどう生かすか論じました。"}
+    en: {"question":"Can a digital twin capture an experience?","summary":"This review proposes linking models of people, objects and robots in VR. It explores how experiencing a task from a first-person perspective could inform the design of assistive robots."}
   - key: "Mizuchi2023"
     year: "2023"
     area: "cup"
@@ -92,9 +101,10 @@ papers:
     authors: "Yoshiaki Mizuchi, Hiroki Yamada, Tetsunari Inamura"
     venue: "Advanced Robotics"
     doi: "10.1080/01691864.2022.2145235"
-    icons: ["headset","cloud","clock"]
-    ja: {"labels":["会場と遠隔地","クラウド","通信遅延"],"question":"離れたチームと、同じ仮想空間で競技できるか。","summary":"RoboCup Asia-Pacific 2021で会場参加と遠隔参加を組み合わせました。クラウドを介した通信の遅れが、人とロボットのやりとりに及ぼす影響を調べました。"}
-    en: {"labels":["Hybrid event","Cloud","Latency"],"question":"Can remote teams compete in the same room?","summary":"At RoboCup Asia-Pacific 2021, local and remote participants met in VR. We measured network latency to assess whether cloud communication interfered with interaction."}
+    media:
+      - {"file":"rcap","ja":"Human Navigationでロボットの案内とカメラ映像を確認する画面。","en":"The Human Navigation interface showing instructions and camera feeds.","source":"NII Open House 2021 · Human Navigation"}
+    ja: {"question":"離れたチームと、同じ仮想空間で競技できるか。","summary":"RoboCup Asia-Pacific 2021で会場参加と遠隔参加を組み合わせました。クラウドを介した通信の遅れが、人とロボットのやりとりに及ぼす影響を調べました。"}
+    en: {"question":"Can remote teams compete in the same room?","summary":"At RoboCup Asia-Pacific 2021, local and remote participants met in VR. We measured network latency to assess whether cloud communication interfered with interaction."}
   - key: "InamuraAvatar2022"
     year: "2022"
     area: "agency"
@@ -103,9 +113,10 @@ papers:
     authors: "Tetsunari Inamura, Shinichirou Eitoku, Iwaki Toshima, Shinya Shimizu, Atsushi Fukayama, Shiro Ozawa, Takao Nakamura"
     venue: "International Conference on Human-Agent Interaction"
     doi: "10.1145/3527188.3561916"
-    icons: ["person","repeat","mirror"]
-    ja: {"labels":["本人の運動","動作への介入","自分らしさ"],"question":"動きが変わっても、アバターは自分らしいか。","summary":"自分の身体の動きを映すアバターに、繰り返し動作への介入を加えました。アバターの振る舞いをどこまで自分らしいと感じるかを調べました。"}
-    en: {"labels":["Movement","Intervention","Identity"],"question":"Does the avatar still feel like me?","summary":"We intervened in the repetitive movements of a self-avatar and examined how that altered the sense that its behavior reflected the individual controlling it."}
+    media:
+      - {"file":"avatar","ja":"VRで発表する自己アバターと、身ぶりを再生する操作画面。","en":"A self-avatar giving a talk in VR beside the gesture playback controls.","source":"HAI 2022 · Fig. 3","paper":true}
+    ja: {"question":"動きが変わっても、アバターは自分らしいか。","summary":"自分の身体の動きを映すアバターに、繰り返し動作への介入を加えました。アバターの振る舞いをどこまで自分らしいと感じるかを調べました。"}
+    en: {"question":"Does the avatar still feel like me?","summary":"We intervened in the repetitive movements of a self-avatar and examined how that altered the sense that its behavior reflected the individual controlling it."}
   - key: "Inamura2021"
     year: "2021"
     area: "vr"
@@ -114,9 +125,10 @@ papers:
     authors: "Tetsunari Inamura, Yoshiaki Mizuchi"
     venue: "Frontiers in Robotics and AI"
     doi: "10.3389/frobt.2021.549360"
-    icons: ["point","replay","robots"]
-    ja: {"labels":["指差しを記録","同じ動作を再生","ロボットを比較"],"question":"同じ指差しを、複数のロボットに見せられるか。","summary":"SIGVerseで人の身振りを記録し、同じ場面を再生しました。World Robot Summitの片付け競技では、指差しから対象物を選ぶロボットを共通の条件で比較できます。"}
-    en: {"labels":["Point","Replay","Compare"],"question":"Can several robots see exactly the same gesture?","summary":"SIGVerse records and replays human gestures. In the World Robot Summit cleanup task, competing robots could identify an object from the same pointing motion under matched conditions."}
+    media:
+      - {"file":"sigverse","ja":"Interactive Cleanupで、人が指した物をロボットが拾うまでの様子。","en":"In Interactive Cleanup, a person points to an object and the robot picks it up.","source":"Frontiers in Robotics and AI 2021 · Fig. 7","license":"by","paper":true}
+    ja: {"question":"同じ指差しを、複数のロボットに見せられるか。","summary":"SIGVerseで人の身振りを記録し、同じ場面を再生しました。World Robot Summitの片付け競技では、指差しから対象物を選ぶロボットを共通の条件で比較できます。"}
+    en: {"question":"Can several robots see exactly the same gesture?","summary":"SIGVerse records and replays human gestures. In the World Robot Summit cleanup task, competing robots could identify an object from the same pointing motion under matched conditions."}
   - key: "Mizuchi2020"
     year: "2020"
     area: "cup"
@@ -125,9 +137,10 @@ papers:
     authors: "Yoshiaki Mizuchi, Tetsunari Inamura"
     venue: "Advanced Robotics"
     doi: "10.1080/01691864.2019.1698462"
-    icons: ["log","weights","rating"]
-    ja: {"labels":["競技ログ","配点を調整","人の評価"],"question":"競技の配点は、人の評価にどこまで近づけるか。","summary":"ロボットに案内される人の行動を競技中に記録しました。複数の測定項目をどの比重で点数に反映すれば、人による評価に近づくかを検討しました。"}
-    en: {"labels":["Event log","Weights","Judgments"],"question":"What should count toward a competition score?","summary":"Using behavior recorded during a robot competition, we studied how to weight measurable aspects of a run so that the score better approximates human judgments."}
+    media:
+      - {"file":"criteria","ja":"ヘッドセットを着けた参加者と、ロボットからの指示が表示された仮想空間。","en":"A participant using a headset and the robot’s instructions in the virtual scene.","source":"Mizuchi & Inamura · JSAI 2019 · Fig. 3 (top)"}
+    ja: {"question":"競技の配点は、人の評価にどこまで近づけるか。","summary":"ロボットに案内される人の行動を競技中に記録しました。複数の測定項目をどの比重で点数に反映すれば、人による評価に近づくかを検討しました。"}
+    en: {"question":"What should count toward a competition score?","summary":"Using behavior recorded during a robot competition, we studied how to weight measurable aspects of a run so that the score better approximates human judgments."}
   - key: "Mizuchi2019"
     year: "2019"
     area: "cup"
@@ -136,9 +149,10 @@ papers:
     authors: "Yoshiaki Mizuchi, Tetsunari Inamura"
     venue: "RoboCup 2019: Robot World Cup XXIII"
     doi: "10.1007/978-3-030-35699-6_16"
-    icons: ["route","replay","eye"]
-    ja: {"labels":["案内に従う","行動の再生","第三者評価"],"question":"案内の分かりやすさは、行動履歴から読めるか。","summary":"VRでロボットの指示に従って物を運ぶ様子を第三者が評価しました。所要時間や指示回数など、競技中に記録できる情報から評価を推定できることを示しました。"}
-    en: {"labels":["Follow","Replay","Observers"],"question":"Can a movement log predict an observer’s rating?","summary":"Observers watched replays of people carrying objects under robot guidance in VR. Measures such as elapsed time and the number of instructions helped estimate their ratings."}
+    media:
+      - {"file":"subjective","ja":"参加者が身をかがめて物を取る動きと、仮想空間のアバター。","en":"A participant bends to pick up an object, mirrored by the avatar in VR.","source":"Mizuchi & Inamura · JSAI 2019 · Fig. 3 (bottom)"}
+    ja: {"question":"案内の分かりやすさは、行動履歴から読めるか。","summary":"VRでロボットの指示に従って物を運ぶ様子を第三者が評価しました。所要時間や指示回数など、競技中に記録できる情報から評価を推定できることを示しました。"}
+    en: {"question":"Can a movement log predict an observer’s rating?","summary":"Observers watched replays of people carrying objects under robot guidance in VR. Measures such as elapsed time and the number of instructions helped estimate their ratings."}
   - key: "Mizuchi2017"
     year: "2017"
     area: "vr"
@@ -147,9 +161,10 @@ papers:
     authors: "Yoshiaki Mizuchi, Tetsunari Inamura"
     venue: "Annual Conference of the Japanese Society for Artificial Intelligence"
     doi: "10.11517/pjsai.JSAI2017.0_4G1OS14a4"
-    icons: ["robot","bridge","cube"]
-    ja: {"labels":["ROS制御","双方向通信","Unityの世界"],"question":"実機の制御プログラムを仮想空間でも使えるか。","summary":"ロボットの制御を担うROSと、仮想環境を描くUnityを接続しました。センサー情報の処理性能と、遠隔地のアバター同士が同期するまでの遅れを検証しました。"}
-    en: {"labels":["ROS control","Bridge","Unity world"],"question":"Can a physical robot’s controller work in VR?","summary":"We connected ROS robot controllers to a Unity environment and tested sensor simulation performance and the delay between synchronized avatars."}
+    media:
+      - {"file":"unity-ros","ja":"Unityの仮想キッチンと、ROSで受信したカラー画像・深度画像。","en":"A virtual kitchen in Unity and the RGB and depth images received by ROS.","source":"Mizuchi & Inamura · JSAI 2017 · Presentation"}
+    ja: {"question":"実機の制御プログラムを仮想空間でも使えるか。","summary":"ロボットの制御を担うROSと、仮想環境を描くUnityを接続しました。センサー情報の処理性能と、遠隔地のアバター同士が同期するまでの遅れを検証しました。"}
+    en: {"question":"Can a physical robot’s controller work in VR?","summary":"We connected ROS robot controllers to a Unity environment and tested sensor simulation performance and the delay between synchronized avatars."}
   - key: "Mimura2017"
     year: "2017"
     area: "learning"
@@ -158,9 +173,10 @@ papers:
     authors: "Tomohiro Mimura, Yoshinobu Hagiwara, Tadahiro Taniguchi, Tetsunari Inamura"
     venue: "Advanced Robotics"
     doi: "10.1080/01691864.2016.1270854"
-    icons: ["joints","touch","tree"]
-    ja: {"labels":["協調運動","触覚の分布","関節の推定"],"question":"触覚だけで身体のつながりを学べるか。","summary":"五つの部位からなる身体モデルを動かし、接触のパターンから関節のつながりを推定しました。視覚を使わない推定の可能性と、精度の限界が見えました。"}
-    en: {"labels":["Motion","Touch","Joint structure"],"question":"Can touch reveal how a body is connected?","summary":"A simulated body with five parts moved and sensed contact. A Bayesian model recovered aspects of its joint structure without vision, although accuracy remained limited."}
+    media:
+      - {"file":"schema","ja":"触覚データから推定した身体表面の位置関係を平面と立体で表示。","en":"Two- and three-dimensional maps of the body surface estimated from touch.","source":"Mimura et al. · Fig. 6","url":"https://arxiv.org/abs/1612.00305"}
+    ja: {"question":"触覚だけで身体のつながりを学べるか。","summary":"五つの部位からなる身体モデルを動かし、接触のパターンから関節のつながりを推定しました。視覚を使わない推定の可能性と、精度の限界が見えました。"}
+    en: {"question":"Can touch reveal how a body is connected?","summary":"A simulated body with five parts moved and sensed contact. A Bayesian model recovered aspects of its joint structure without vision, although accuracy remained limited."}
   - key: "Taniguchi2016"
     year: "2016"
     area: "learning"
@@ -169,9 +185,10 @@ papers:
     authors: "Akira Taniguchi, Tadahiro Taniguchi, Tetsunari Inamura"
     venue: "IEEE Transactions on Cognitive and Developmental Systems"
     doi: "10.1109/TCDS.2016.2565542"
-    icons: ["speech","map","pin"]
-    ja: {"labels":["発話を聞く","位置と結ぶ","自己位置推定"],"question":"ロボットは「台所」をどう覚えるか。","summary":"SIGVerseと実機のTurtleBot2で、発話を聞いた場所と音声を結び付けました。ロボットは文の中から場所の名前を見つけ、その知識で自分の位置を絞り込めました。"}
-    en: {"labels":["Speech","Place concept","Localization"],"question":"How does a robot learn the word “kitchen”?","summary":"In SIGVerse and on a TurtleBot2, a robot linked speech to its location. It discovered place names in continuous speech, then used them to reduce uncertainty about where it was."}
+    media:
+      - {"file":"spatial","ja":"場所の名前をロボットに話しかけて教えた地点を示す地図。","en":"The map marks where a person taught the robot place names by speaking.","source":"Taniguchi et al. · Fig. 10","url":"https://arxiv.org/abs/1602.01208"}
+    ja: {"question":"ロボットは「台所」をどう覚えるか。","summary":"SIGVerseと実機のTurtleBot2で、発話を聞いた場所と音声を結び付けました。ロボットは文の中から場所の名前を見つけ、その知識で自分の位置を絞り込めました。"}
+    en: {"question":"How does a robot learn the word “kitchen”?","summary":"In SIGVerse and on a TurtleBot2, a robot linked speech to its location. It discovered place names in continuous speech, then used them to reduce uncertainty about where it was."}
   - key: "Inamura2014"
     year: "2014"
     area: "cup"
@@ -180,9 +197,10 @@ papers:
     authors: "Tetsunari Inamura, Jeffrey Too Chuan Tan, Yoshinobu Hagiwara, Komei Sugiura, Takayuki Nagai, Hiroyuki Okada"
     venue: "Journal of Japan Society for Fuzzy Theory and Intelligent Informatics"
     doi: "10.3156/jsoft.26.698"
-    icons: ["people","home","log"]
-    ja: {"labels":["複数の参加者","仮想の家","対話の蓄積"],"question":"家庭でのやりとりを、どう大規模に集めるか。","summary":"複数の参加者が同じ仮想の家に入り、ロボットとやりとりできる競技の枠組みを提案しました。長時間の対話を集める研究とRoboCup@Homeを結び付けました。"}
-    en: {"labels":["Participants","Virtual home","Interaction log"],"question":"How can a competition collect everyday interactions?","summary":"We proposed a RoboCup@Home simulation in which multiple people enter one virtual home. The framework connects competition tasks to the collection of extended human–robot interactions."}
+    media:
+      - {"file":"home2014","ja":"仮想の部屋を捉えたロボットの視野と、ヘッドセットを着けた参加者。","en":"The robot’s view of a virtual room, with the headset user shown in the inset.","source":"SIGVerse · Demo 2014"}
+    ja: {"question":"家庭でのやりとりを、どう大規模に集めるか。","summary":"複数の参加者が同じ仮想の家に入り、ロボットとやりとりできる競技の枠組みを提案しました。長時間の対話を集める研究とRoboCup@Homeを結び付けました。"}
+    en: {"question":"How can a competition collect everyday interactions?","summary":"We proposed a RoboCup@Home simulation in which multiple people enter one virtual home. The framework connects competition tasks to the collection of extended human–robot interactions."}
   - key: "Inamura2012"
     year: "2012"
     area: "cup"
@@ -191,9 +209,10 @@ papers:
     authors: "Tetsunari Inamura, Jeffrey Too Chuan Tan"
     venue: "IEEE/SICE International Symposium on System Integration"
     doi: "10.1109/SII.2012.6426942"
-    icons: ["headset","mirror","robot"]
-    ja: {"labels":["実世界の人","アバター","仮想ロボット"],"question":"人がロボット競技の中に入ったら。","summary":"没入型VRを使い、参加者が仮想の生活支援ロボットとやりとりできるRoboCup@Homeシミュレータを開発しました。人の行動を競技に取り入れる一歩です。"}
-    en: {"labels":["VR user","Avatar","Virtual robot"],"question":"What if a person could step into the simulation?","summary":"We developed an immersive RoboCup@Home simulator so people could interact directly with a virtual service robot. Their actions became part of the competition environment."}
+    media:
+      - {"file":"immersive","ja":"ヘッドセットを通して見た、仮想の室内で指差しをするロボット。","en":"A robot points across a virtual room as seen through the headset.","source":"Tan & Inamura · NII Open House 2012"}
+    ja: {"question":"人がロボット競技の中に入ったら。","summary":"没入型VRを使い、参加者が仮想の生活支援ロボットとやりとりできるRoboCup@Homeシミュレータを開発しました。人の行動を競技に取り入れる一歩です。"}
+    en: {"question":"What if a person could step into the simulation?","summary":"We developed an immersive RoboCup@Home simulator so people could interact directly with a virtual service robot. Their actions became part of the competition environment."}
   - key: "Hashimoto2010"
     year: "2010"
     area: "vr"
@@ -202,9 +221,10 @@ papers:
     authors: "Takashi Hashimoto, Tetsunari Inamura, Tomohiro Shibata, Hideaki Sena"
     venue: "Journal of the Robotics Society of Japan"
     doi: "10.7210/jrsj.28.407"
-    icons: ["cube","eye","speech"]
-    ja: {"labels":["物理環境","知覚","対話"],"question":"相手の反応で次の行動が変わる世界をどう作るか。","summary":"物の動き、身体を通じた知覚、相手との対話を同じ環境で扱うSIGVerseを紹介しました。環境を組み立てながら社会的知能の成り立ちを調べる試みです。"}
-    en: {"labels":["Physics","Perception","Dialogue"],"question":"How can we simulate a social exchange?","summary":"SIGVerse brings physics, perception and communication into one environment. Building these mechanisms together lets us study how one agent’s response shapes the next action of another."}
+    media:
+      - {"file":"society","ja":"力覚装置でへらを動かし、画面のロボットとお好み焼きを作る実験。","en":"A haptic device lets a person use a spatula to cook okonomiyaki with a virtual robot.","source":"Hashimoto et al. · JRSJ 2010 · Fig. 2","paper":true}
+    ja: {"question":"相手の反応で次の行動が変わる世界をどう作るか。","summary":"物の動き、身体を通じた知覚、相手との対話を同じ環境で扱うSIGVerseを紹介しました。環境を組み立てながら社会的知能の成り立ちを調べる試みです。"}
+    en: {"question":"How can we simulate a social exchange?","summary":"SIGVerse brings physics, perception and communication into one environment. Building these mechanisms together lets us study how one agent’s response shapes the next action of another."}
   - key: "Inamura2004"
     year: "2004"
     area: "learning"
@@ -213,9 +233,10 @@ papers:
     authors: "Tetsunari Inamura, Iwaki Toshima, Hiroaki Tanie, Yoshihiko Nakamura"
     venue: "The International Journal of Robotics Research"
     doi: "10.1177/0278364904042199"
-    icons: ["wave","network","imitate"]
-    ja: {"labels":["動きを見る","原始シンボル","動きを生む"],"question":"人の動きを自分の身体で再現するには。","summary":"人の動作を認識することと、自分でその動作を生み出すことを、隠れマルコフモデルで結び付けました。模倣を通して、動きが記号になる過程を考えます。"}
-    en: {"labels":["Observe","Proto-symbol","Reproduce"],"question":"How do you perform a movement you have seen?","summary":"We linked motion recognition and generation through a shared representation based on hidden Markov models. Imitation offered a way to study how symbols emerge from movement."}
+    media:
+      - {"file":"mimesis","ja":"ヒューマノイドが人の動作を模倣するシミュレーション。","en":"A simulated humanoid reproduces a human movement.","source":"T. Inamura · MBZUAI 2024 · Demo"}
+    ja: {"question":"人の動きを自分の身体で再現するには。","summary":"人の動作を認識することと、自分でその動作を生み出すことを、隠れマルコフモデルで結び付けました。模倣を通して、動きが記号になる過程を考えます。"}
+    en: {"question":"How do you perform a movement you have seen?","summary":"We linked motion recognition and generation through a shared representation based on hidden Markov models. Imitation offered a way to study how symbols emerge from movement."}
   - key: "Inamura2000"
     year: "2000"
     area: "learning"
@@ -224,6 +245,7 @@ papers:
     authors: "Tetsunari Inamura, Masayuki Inaba"
     venue: "9th IEEE International Workshop on Robot and Human Interactive Communication (RO-MAN)"
     doi: "10.1109/ROMAN.2000.892503"
-    icons: ["speech","network","speak"]
-    ja: {"labels":["対話の経験","確率モデル","質問か行動か"],"question":"ロボットはいつ人に聞き返すべきか。","summary":"人との対話で得た経験をベイジアンネットワークで表し、行動の選択と質問の仕方を同じモデルで扱いました。ロボットが徐々に自分で行動を選べるようにする研究です。"}
-    en: {"labels":["Dialogue","Belief model","Ask or act"],"question":"When should a robot ask for help?","summary":"A Bayesian network connected action selection with decisions about dialogue. We studied how a personal robot could draw on earlier exchanges to act more independently."}
+    media:
+      - {"file":"dialogue","ja":"音声とジョイスティックで移動ロボットに障害物のある廊下を走らせる実験。","en":"A mobile robot navigates a corridor with obstacles using speech and joystick input.","source":"Inamura & Inaba · RO-MAN 2000 · Presentation"}
+    ja: {"question":"ロボットはいつ人に聞き返すべきか。","summary":"人との対話で得た経験をベイジアンネットワークで表し、行動の選択と質問の仕方を同じモデルで扱いました。ロボットが徐々に自分で行動を選べるようにする研究です。"}
+    en: {"question":"When should a robot ask for help?","summary":"A Bayesian network connected action selection with decisions about dialogue. We studied how a personal robot could draw on earlier exchanges to act more independently."}
