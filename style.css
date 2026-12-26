@@ -28,13 +28,15 @@ section{padding:38px 0 44px}.heading{justify-content:space-between;gap:14px;flex
 h2{font-size:clamp(29px,3vw,39px);line-height:1.25;margin-bottom:22px}.heading{margin-bottom:22px}.heading h2{margin:0}
 .heading small{color:var(--muted);font-size:13px}
 #research{padding-top:24px}#research h2{font-size:29px}#research .heading{margin-bottom:19px}
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px}
 .gallery button{text-align:left;align-self:start;border-radius:15px}
 .gallery img{width:100%;aspect-ratio:1.44;border-radius:15px;background:var(--soft);transition:filter .2s}
+.gallery .emblem{object-fit:contain;padding:7px;background:white;border:1px solid var(--line)}
+.gallery .navigation{object-position:50% 75%}
 .gallery button:hover img{filter:brightness(1.09)}
 .gallery button[aria-pressed=true] img{outline:2px solid var(--green);outline-offset:4px}
 .tag{display:block;margin:15px 0 5px}
-.gallery strong{display:block;font-size:clamp(21px,2.25vw,29px);line-height:1.25}
+.gallery strong{display:block;font-size:clamp(20px,1.95vw,25px);line-height:1.25}
 .gallery strong span{color:var(--green);font-family:Arial;font-size:.7em}
 .gallery em{display:block;margin-top:6px;color:var(--muted);font-style:normal;font-size:14px;line-height:1.55}
 .detail{max-width:900px;border-left:3px solid var(--green);margin-top:29px;padding:4px 23px}
@@ -51,6 +53,7 @@ h3{font-size:clamp(19px,1.8vw,24px);line-height:1.44;margin:4px 0 10px;letter-sp
 .cvgrid{display:grid;grid-template-columns:1fr 2fr;gap:5%}.person img{border-radius:50%;object-position:50% 22%;margin:0 0 16px}
 .entry{padding:15px 0}.person h3{font-size:21px}.service{justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:15px 0}
 footer{gap:21px;padding:25px 0 37px;color:var(--muted);font-size:13px;flex-wrap:wrap}footer span{margin-right:auto}
+@media(max-width:1050px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.gallery strong{font-size:25px}}
 @media(max-width:940px){
 header{gap:14px;flex-wrap:wrap;padding:14px 0}.brand{font-size:20px}
 nav{order:3;justify-content:space-between;width:100%;font-size:13px}
@@ -61,7 +64,7 @@ body{font-size:15px}.wrap{width:90%}header{gap:11px}.brand{font-size:19px;gap:7p
 nav{font-size:clamp(11px,3.1vw,13px);gap:6px}.mast{padding:25px 0}.mast p{font-size:14px}.subtitle{font-size:13px}
 h1{font-size:clamp(31px,8.9vw,49px)}.label{font-size:10px;letter-spacing:.7px}.buttons{gap:15px;font-size:13px;margin-top:16px}
 .primary{padding:9px 16px}.link{font-size:13px}.heading small{display:none}
-section{padding:26px 0 30px}.gallery,.cvgrid{display:block}.gallery button{display:block;width:100%;margin-bottom:23px}.gallery img{aspect-ratio:1.87}.gallery strong{font-size:25px}
+section{padding:26px 0 30px}.gallery,.cvgrid{display:block}.gallery button{display:block;width:100%;margin-bottom:23px}.gallery img{aspect-ratio:1.6}.gallery strong{font-size:25px}
 .tag{margin-top:12px}.detail{padding:2px 14px;margin-top:18px}.outlook{padding:20px}
 h2,#research h2{font-size:26px}.heading{gap:9px}.pub{display:block;padding:16px 0}.pub h3{font-size:17px;margin-top:5px}.pub .year{font-size:14px}
 .filters{font-size:13px;gap:7px 15px}.person{margin-bottom:22px}.entry{grid-template-columns:78px 1fr;gap:9px}.entry .year{font-size:13px}
