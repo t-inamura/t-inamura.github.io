@@ -1,0 +1,97 @@
+---
+layout: default
+---
+{% assign ja = false %}
+{% assign root = '/' %}
+{% if page.lang == 'ja' %}{% assign ja = true %}{% assign root = '/ja/' %}{% endif %}
+{% assign gallery = false %}
+{% if page.section == 'research' %}{% assign gallery = true %}{% endif %}
+<div class="intro">
+  <div class="label">Tetsunari Inamura &nbsp; / &nbsp; {{ page.section }}</div>
+  <h1>{{ page.heading }}</h1>
+  {% unless page.section == 'cv' %}<p>{{ page.description | escape }}</p>{% endunless %}
+</div>
+{% if page.section == 'cv' %}
+<section id="cv">
+<div class="heading"><h2>{% if ja %}学歴・職歴{% else %}Education and appointments{% endif %}</h2><a class="link" href="/cv/inamura.pdf">{% if ja %}英文略歴{% else %}Short CV{% endif %} (PDF) ↓</a></div>
+<div class="cvgrid">
+<div class="person"><img src="/images/profile.jpg" alt="{% if ja %}稲邑哲也{% else %}Tetsunari Inamura{% endif %}" width="128" height="128" loading="lazy">
+<h3>{% if ja %}稲邑 哲也　博士（工学）{% else %}Tetsunari Inamura, Ph.D.{% endif %}</h3>
+<p>{% if ja %}玉川大学 脳科学研究所<br>先端知能・ロボット研究センター主任{% else %}Head, Advanced Intelligence &amp; Robotics Research Center<br>Brain Science Institute, Tamagawa University{% endif %}</p>
+<a class="link" href="{% if ja %}https://www.tamagawa.jp/research/brain/researcher.html{% else %}https://www.tamagawa.jp/research/brain_e/aibot.html{% endif %}">{% if ja %}玉川大学{% else %}Tamagawa University{% endif %} ↗</a>
+</div>
+<div>{% for row in site.data.cv.positions %}
+<div class="entry"><span class="year">{{ row[0] }}</span><div><strong>{% if ja %}{{ row[2] | escape }}{% else %}{{ row[1] | escape }}{% endif %}</strong>
+<p>{% if ja %}{{ row[4] | escape }}{% else %}{{ row[3] | escape }}{% endif %}</p></div></div>
+{% endfor %}</div></div></section>
+<section id="service"><h2>{% if ja %}研究代表・学会活動{% else %}Leadership and service{% endif %}</h2>
+{% for item in site.data.cv.service %}<a class="service" href="{% if ja %}{{ item[3] }}{% else %}{{ item[2] }}{% endif %}">{% if ja %}{{ item[1] | escape }}{% else %}{{ item[0] | escape }}{% endif %} <span>↗</span></a>{% endfor %}
+</section>
+
+{% elsif page.section == 'journey' %}
+<section class="timeline">
+  {% for event in site.data.journey %}
+    {% assign story = event[page.lang] %}
+    <article>
+      <time datetime="{{ event.year }}">{{ event.year }}</time>
+      <div><h2>{{ story.title | escape }}</h2><p>{{ story.body | escape }}</p>
+      <div class="sources">{% for ref in event.links %}
+        <a class="link" href="{% if ja %}{{ ref[1] | replace: '/en/research/', '/ja/research/' }}{% else %}{{ ref[1] }}{% endif %}">{{ ref[0] | escape }} ↗</a>
+      {% endfor %}</div></div>
+    </article>
+  {% endfor %}
+  {% if ja %}<div class="outlook"><div class="label">これからの研究 &nbsp;/&nbsp; Embodied AI</div><h3>どこまで手を貸し、いつ見守るか。</h3><p>例えば、片付けの途中で手を止めた人に、ロボットが置き場所を示すのか、代わりに運ぶのか、少し待つのか。目の前の作業と、その人が次に一人で取り組む場面の両方を見据えて、支援のあり方を考えます。</p></div>{% else %}<div class="outlook"><div class="label">Looking ahead &nbsp;/&nbsp; Embodied AI</div><h3>When should a robot step back?</h3><p>A robot may finish a task quickly by taking over. I want to design assistance that also helps a person approach the same task independently the next time. This connects the study of embodied AI with the study of human agency.</p></div>{% endif %}
+</section>
+{% else %}
+{% if gallery %}
+  <aside class="focus">
+    <div><span class="label">{% if ja %}進行中の研究{% else %}Ongoing research{% endif %} · JST CREST</span>
+    <h2>Self-Mirroring Twins</h2>
+    <p>{% if ja %}自分に似た分身が別のやり方を試す姿を見たとき、自分ならどうするか。日々の行動を振り返り、次の一歩を選ぶきっかけを探っています。{% else %}What happens when a digital counterpart tries a different approach? We study how that experience might help people reflect on their habits and choose their next step.{% endif %}</p></div>
+    <a class="link" href="https://self-mirroring-twins.org/{{ page.lang }}/research/">{% if ja %}プロジェクトへ{% else %}Visit SeMT{% endif %} ↗</a>
+  </aside>
+  {% include abstract.html mode="symbols" %}
+{% endif %}
+<section class="collection">
+  <div class="heading">
+    <h2>{% if gallery %}{% if ja %}論文で見る研究{% else %}Research by paper{% endif %}{% else %}{% if ja %}論文・解説{% else %}Papers and reviews{% endif %}{% endif %} <span class="total" aria-live="polite">{{ site.data.research.papers | size }}</span></h2>
+    {% if gallery %}<a class="link" href="{{ root }}publications/">{% if ja %}書誌情報・BibTeX{% else %}Publications &amp; BibTeX{% endif %} →</a>
+    {% else %}<a class="link" download href="/publications.bib">BibTeX ↓</a>{% endif %}
+  </div>
+  <div class="tools" hidden>
+    <div class="filters" role="group" aria-label="{% if ja %}テーマ{% else %}Topics{% endif %}">
+    {% for topic in site.data.research.topics %}
+      <button type="button" data-filter="{{ topic.id }}" aria-pressed="{% if topic.id == 'all' %}true{% else %}false{% endif %}">{{ topic[page.lang] | escape }}</button>
+    {% endfor %}
+    </div>
+    <input type="search" aria-label="{% if ja %}研究を検索{% else %}Search papers{% endif %}" placeholder="{% if ja %}著者・年・キーワード{% else %}Author, year, keyword{% endif %}">
+  </div>
+  <div class="empty" hidden>{% if ja %}条件に合う論文はありません。{% else %}No matching papers.{% endif %} <button class="link" type="button">{% if ja %}条件をクリア{% else %}Clear filters{% endif %}</button></div>
+  <div class="{% if gallery %}studies{% else %}bibliography{% endif %}">
+  {% for item in site.data.research.papers %}
+    {% assign copy = item[page.lang] %}
+    {% if gallery %}
+    <article class="study" data-area="{{ item.area }}" data-key="{{ item.key }}" data-index="{{ item.doi }} {{ item.title | escape }} {{ item.authors | escape }} {{ item.venue | escape }} {{ item.ja.question | escape }} {{ item.en.question | escape }}">
+      {% include abstract.html mode="diagram" %}
+      <div class="caption"><div class="label">{{ item.year }} &nbsp; / &nbsp; {{ item.short | escape }}</div>
+      <h3>{{ copy.question | escape }}</h3><p>{{ copy.summary | escape }}</p></div>
+      <div class="paperlinks">
+        <a class="link" href="https://doi.org/{{ item.doi }}" title="{{ item.title | escape }}">{% if ja %}原論文{% else %}Paper{% endif %} ↗</a>
+        <a href="{{ root }}publications/?paper={{ item.key }}">{% if ja %}書誌情報{% else %}Citation{% endif %} →</a>
+      </div>
+    </article>
+    {% else %}
+    <article class="pub" data-area="{{ item.area }}" data-key="{{ item.key }}" data-index="{{ item.doi }} {{ item.ja.question | escape }} {{ item.en.question | escape }} {{ item.short }}">
+      <span class="year">{{ item.year }}</span>
+      <div><h3 lang="en"><a href="https://doi.org/{{ item.doi }}">{{ item.title | escape }} ↗</a></h3>
+        <p lang="en">{{ item.authors | escape | replace: 'Tetsunari Inamura', '<strong>Tetsunari Inamura</strong>' }}</p>
+        <small>{{ item.venue | escape }}</small>
+        <a class="diagram-link" href="{{ root }}research/?paper={{ item.key }}">{% if ja %}図解を見る{% else %}Graphical abstract{% endif %} →</a>
+      </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+  </div>
+  <a class="link more" href="https://researchmap.jp/inamura">{% if ja %}researchmapで業績を見る{% else %}More publications on researchmap{% endif %} ↗</a>
+</section>
+{% endif %}
