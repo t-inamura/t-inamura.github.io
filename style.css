@@ -92,15 +92,25 @@ nav a[aria-current]{color:var(--green);box-shadow:0 2px var(--green)}
 .tools input{font:inherit;font-size:14px;min-width:0;width:226px;max-width:100%;padding:8px 14px;border:1px solid #95b7b5;border-radius:22px;background:white;color:var(--ink)}
 .tools input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .studies{gap:32px 22px}
-.study{display:flex;flex-direction:column;border-bottom:1px solid var(--line);padding-bottom:16px;--tint:#e4f3f0;--sea:#32998d;--skin:#ffdbab}
-.study[data-area="hri"]{--tint:#e8f0fa;--sea:#6896c4}
-.study[data-area="cup"]{--tint:#fff1dc;--sea:#41a99f}
-.study[data-area="learning"]{--tint:#edeaf8;--sea:#948aca}
-.study[data-area="agency"]{--tint:#e7f4ef;--sea:#5aba9d}
-.symbols{position:absolute;overflow:hidden}
-.abstract{width:100%;height:auto;display:block;border-radius:14px;background:var(--tint);font-size:12px;font-weight:600}
-.abstract .flow{stroke:var(--green)}
-.hot{fill:#ff9767}
+.study{display:flex;flex-direction:column;min-width:0;border-bottom:1px solid var(--line);padding-bottom:16px}
+.study-media figure,.viewer figure{margin:0}
+.study-photo{display:block;position:relative;cursor:zoom-in;overflow:hidden;border-radius:12px;background:#f0f4f3}
+.study-photo img{width:100%;aspect-ratio:16/9;object-fit:contain}
+.study-photo span{position:absolute;right:9px;bottom:9px;background:rgba(7,36,46,.86);color:white;padding:4px 10px;border-radius:20px;font:500 12px/1.5 system-ui}
+.study-photo:hover span,.study-photo:focus-visible span{background:var(--green)}
+.photo-source,.photo-credit{display:block;font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}
+.photo-source a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#99b4b2}
+.study-media .photo-description,.study-media .photo-credit{display:none}
+.viewer{width:min(1040px,95vw);max-width:none;max-height:94vh;max-height:94dvh;overscroll-behavior:contain;padding:0 16px 18px;background:white;color:var(--ink);border:0;border-radius:16px}
+.viewer::backdrop{background:rgba(3,22,30,.82)}
+body:has(.viewer[open]){overflow:hidden}
+.viewer-controls{display:flex;position:sticky;top:0;align-items:center;gap:12px;background:white;min-height:58px;font-size:14px}
+.viewer-controls button{min-height:44px;min-width:44px;color:var(--green);font-weight:600}
+.viewer-controls form{margin-left:auto}
+.viewer img{width:auto;height:auto;max-width:100%;max-height:65vh;max-height:65dvh;margin:auto;object-fit:contain}
+.viewer figcaption{margin-top:12px;line-height:1.55}
+.viewer .photo-source{font-size:14px}
+@media(max-width:450px){.viewer{padding:0 10px 14px}.viewer-controls{gap:8px;font-size:13px}.viewer figcaption{font-size:14px}}
 .caption{padding:17px 2px 15px;flex:1}
 .caption h3{font-size:20px;line-height:1.45;margin:7px 0 10px;text-wrap:pretty}
 .caption h3:lang(ja){font-size:18px;line-height:1.6}
@@ -125,7 +135,7 @@ nav a[aria-current]{color:var(--green);box-shadow:0 2px var(--green)}
   .timeline h2,.collection h2{font-size:21px}.timeline p{font-size:14px}
   .timeline article>div:before{top:9px;left:-5px;width:9px;height:9px}
   .caption{padding-top:13px}.detail .link+.link{margin-inline-start:0;display:table}
-  .abstract{max-height:215px}.filters button{min-height:32px}
+  .filters button{min-height:32px}
 }
 @media(max-width:355px){.brand{font-size:16px}nav{flex-wrap:wrap}}
 @media print{header,footer,.tools,.paperlinks,.buttons{display:none}.study,.pub,.timeline article{break-inside:avoid}.studies{grid-template-columns:repeat(2,1fr)}}

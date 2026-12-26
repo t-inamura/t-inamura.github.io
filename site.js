@@ -75,3 +75,50 @@ if (highlights) {
   const key = location.hash.slice(1).toLowerCase()
   if (Object.prototype.hasOwnProperty.call(legacy, key)) location.replace('./' + legacy[key] + '/')
 }
+
+// Keep direct image links available when modal dialogs are unsupported.
+const viewer = document.querySelector('.viewer')
+if (viewer && typeof viewer.showModal === 'function') {
+  const steps = [...viewer.querySelectorAll('[data-step]')]
+  const count = viewer.querySelector('.viewer-count')
+  const display = viewer.querySelector('figure')
+  let frames = []
+  let current = 0
+  function showFrame(i) {
+    current = (i + frames.length) % frames.length
+    const frame = frames[current]
+    const photo = frame.querySelector('img').cloneNode()
+    photo.loading = 'eager'
+    display.replaceChildren(photo, frame.querySelector('figcaption').cloneNode(true))
+    count.textContent = frames.length > 1 ? (current + 1) + ' / ' + frames.length : ''
+    steps.forEach(button => { button.hidden = frames.length < 2 })
+    viewer.scrollTop = 0
+  }
+  document.querySelectorAll('.study-media').forEach(group => {
+    const photos = [...group.querySelectorAll('figure')]
+    photos.forEach((frame, i) => {
+      frame.hidden = i > 0
+      const link = frame.querySelector('a')
+      link.setAttribute('aria-haspopup', 'dialog')
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+        event.preventDefault()
+        frames = photos
+        showFrame(i)
+        viewer.showModal()
+      })
+    })
+  })
+  steps.forEach(button => button.addEventListener('click', () => showFrame(current + Number(button.dataset.step))))
+  viewer.addEventListener('keydown', event => {
+    if (frames.length < 2 || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return
+    event.preventDefault()
+    showFrame(current + (event.key === 'ArrowLeft' ? -1 : 1))
+  })
+  viewer.addEventListener('click', event => {
+    if (event.target !== viewer) return
+    const rect = viewer.getBoundingClientRect()
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) viewer.close()
+  })
+}
