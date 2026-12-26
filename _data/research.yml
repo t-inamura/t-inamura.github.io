@@ -18,19 +18,32 @@ topics:
     ja: "認知・学習"
     en: "Cognition & learning"
 papers:
-  - key: "Clocchiatti2026"
+  - key: "InamuraICDL2026"
+    year: "2026"
+    area: "learning"
+    short: "ICDL"
+    title: "Active Inference Model of Learned Helplessness: Overcoming Inference Freezing in Body Schema Acquisition via Joint Action"
+    authors: "Tetsunari Inamura"
+    venue: "2026 IEEE International Conference on Development and Learning (ICDL), pp. 1–8"
+    doi: "10.1109/ICDL67399.2026.11816817"
+    media:
+      - {"file":"icdl2026","ja":"「一緒にやってみよう」。支援者がロボットの腕に手を添え、目標まで一緒に動かす。","en":"“Let’s do it together!” A caregiver guides the robot’s arm to the target.","source":"T. Inamura · ICDL 2026 · Flash talk (detail)"}
+      - {"file":"icdl2026-slide","ja":"1分発表のスライド。課題を易しくする支援と、手を添えて一緒に動く支援を比較。","en":"The one-minute talk compares making the task easier with guiding the arm through the movement.","source":"T. Inamura · ICDL 2026 · Fr-PFP-21"}
+    ja: {"question":"手を離したあとも、ロボットは自分で円を描けるか。","summary":"動かそうとしても思いどおりに動かず、ついに試すのをやめたロボットアーム。学習性無力感のシミュレーションでは、目標を近づけても腕は止まったままでした。ところが、手を添えて一緒に円をなぞると、支援が終わっても自力で円を追い、動かし方を再び学び始めました。"}
+    en: {"question":"What happens when the helping hand lets go?","summary":"A simulated robot arm stopped trying when its movements repeatedly went awry. Bringing the target closer left it frozen. After a caregiver guided it around a circle, it tracked the circle on its own and resumed learning how its joints move its hand."}
+  - key: "InamuraROMAN2026"
     year: "2026"
     area: "agency"
-    short: "AHs"
-    title: "Boosting Self-Efficacy Through Dynamic Difficulty Adjustment in Virtual Reality Exergames"
-    authors: "Alessandro Clocchiatti, Agata Marta Soccini, Tetsunari Inamura"
-    venue: "Augmented Humans International Conference"
-    doi: "10.1145/3795011.3797410"
+    short: "RO-MAN"
+    title: "Self-Efficacy Under the Free Energy Principle: A Mathematical Model for Adaptive Coaching AI"
+    authors: "Tetsunari Inamura"
+    venue: "2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN), pp. 1250–1257"
+    doi: "10.1109/RO-MAN72286.2026.11714682"
     media:
-      - {"file":"exergame","ja":"プレイヤーの視点。近づいてくる緑の敵をパンチで迎え撃つ。","en":"A player raises a virtual fist to punch an approaching green creature.","source":"AHs 2026 · Fig. 1","paper":true}
-      - {"file":"exergame-back","ja":"同じゲームをアバターの背後から見たところ。","en":"The same game seen from behind the player’s avatar.","source":"AHs 2026 · Fig. 1","paper":true}
-    ja: {"question":"ゲームが易しくなると、自分の上達だと感じるか。","summary":"VRで的を打つゲームの難しさを動的に変えました。予備実験では、参加者の半数が何らかの変化に気づきながら、その原因を自分自身に求めました。"}
-    en: {"question":"Was it my punch or the game?","summary":"We varied the difficulty of a VR punching game. In a pilot study, half the participants noticed changes in the game parameters but attributed them to personal factors."}
+      - {"file":"roman2026","ja":"バーベルを握る自分と、鏡に映る圧倒的に筋肉質な理想の自分。","en":"A lifter faces a vastly more muscular version of himself in the mirror.","source":"T. Inamura · RO-MAN 2026 · Oral presentation"}
+      - {"file":"roman2026-goal","ja":"同じ鏡に、今の自分から少し先の目標を映した場合。","en":"The same mirror now shows a goal closer to the lifter’s current ability.","source":"T. Inamura · RO-MAN 2026 · Oral presentation"}
+    ja: {"question":"鏡に映る「理想の自分」を見て、なぜやる気が萎えるのか。","summary":"今の自分から遠すぎる目標は、練習を諦めるきっかけにもなります。そこで、本人が上達をどれだけ正確に捉えられるかに応じて、次の目標を変えるAIコーチを設計しました。シミュレーションでは、自己評価が極端に不確かになると、目標の調整だけでは練習を続けられませんでした。"}
+    en: {"question":"Could seeing your ideal self in the mirror make you quit?","summary":"A distant goal can make practice feel pointless. We modeled an AI coach that adjusts the next target to how accurately learners judge their progress. In simulations, this kept practice going unless self-assessment was so uncertain that changing the target alone could no longer help."}
   - key: "InamuraKendama2025"
     year: "2025"
     area: "agency"
