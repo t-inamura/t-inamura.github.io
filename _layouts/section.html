@@ -50,7 +50,6 @@ layout: default
     <p>{% if ja %}自分に似た分身が別のやり方を試す姿を見たとき、自分ならどうするか。日々の行動を振り返り、次の一歩を選ぶきっかけを探っています。{% else %}What happens when a digital counterpart tries a different approach? We study how that experience might help people reflect on their habits and choose their next step.{% endif %}</p></div>
     <a class="link" href="https://self-mirroring-twins.org/{{ page.lang }}/research/">{% if ja %}プロジェクトへ{% else %}Visit SeMT{% endif %} ↗</a>
   </aside>
-  {% include abstract.html mode="symbols" %}
 {% endif %}
 <section class="collection">
   <div class="heading">
@@ -72,7 +71,7 @@ layout: default
     {% assign copy = item[page.lang] %}
     {% if gallery %}
     <article class="study" data-area="{{ item.area }}" data-key="{{ item.key }}" data-index="{{ item.doi }} {{ item.title | escape }} {{ item.authors | escape }} {{ item.venue | escape }} {{ item.ja.question | escape }} {{ item.en.question | escape }}">
-      {% include abstract.html mode="diagram" %}
+      {% include abstract.html %}
       <div class="caption"><div class="label">{{ item.year }} &nbsp; / &nbsp; {{ item.short | escape }}</div>
       <h3>{{ copy.question | escape }}</h3><p>{{ copy.summary | escape }}</p></div>
       <div class="paperlinks">
@@ -86,7 +85,7 @@ layout: default
       <div><h3 lang="en"><a href="https://doi.org/{{ item.doi }}">{{ item.title | escape }} ↗</a></h3>
         <p lang="en">{{ item.authors | escape | replace: 'Tetsunari Inamura', '<strong>Tetsunari Inamura</strong>' }}</p>
         <small>{{ item.venue | escape }}</small>
-        <a class="diagram-link" href="{{ root }}research/?paper={{ item.key }}">{% if ja %}図解を見る{% else %}Graphical abstract{% endif %} →</a>
+        <a class="diagram-link" href="{{ root }}research/?paper={{ item.key }}">{% if ja %}研究紹介を見る{% else %}View study{% endif %} →</a>
       </div>
     </article>
     {% endif %}
@@ -94,4 +93,15 @@ layout: default
   </div>
   <a class="link more" href="https://researchmap.jp/inamura">{% if ja %}researchmapで業績を見る{% else %}More publications on researchmap{% endif %} ↗</a>
 </section>
+{% if gallery %}
+<dialog class="viewer" aria-label="{% if ja %}研究画像の拡大表示{% else %}Research image viewer{% endif %}">
+  <div class="viewer-controls">
+    <button type="button" data-step="-1">{% if ja %}前の画像{% else %}Previous{% endif %}</button>
+    <span class="viewer-count" aria-live="polite"></span>
+    <button type="button" data-step="1">{% if ja %}次の画像{% else %}Next{% endif %}</button>
+    <form method="dialog"><button autofocus>{% if ja %}閉じる{% else %}Close{% endif %} ×</button></form>
+  </div>
+  <figure aria-live="polite"></figure>
+</dialog>
+{% endif %}
 {% endif %}
