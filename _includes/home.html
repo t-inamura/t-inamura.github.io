@@ -1,0 +1,138 @@
+{% assign ja = false %}
+{% assign root = '/' %}
+{% if page.lang == 'ja' %}{% assign ja = true %}{% assign root = '/ja/' %}{% endif %}
+<section id="research" class="home-section">
+  <div class="heading">
+    <h2>{% if ja %}研究テーマ{% else %}Research themes{% endif %}</h2>
+    <a class="link" href="{{ root }}research/">{% if ja %}研究一覧へ{% else %}All research{% endif %} →</a>
+  </div>
+  <div class="gallery">
+    {% for theme in page.themes %}
+    <button type="button" aria-controls="project{{ forloop.index0 }}">
+      <img src="/images/{{ theme[0] }}" alt="{{ theme[3] | escape }}"{% if forloop.first %} class="emblem"{% endif %}>
+      <span class="tag">{{ theme[4] | escape }}</span>
+      <strong>{{ theme[1] | escape }} <span aria-hidden="true">↘</span></strong>
+      <em>{{ theme[2] | escape }}</em>
+    </button>
+    {% endfor %}
+  </div>
+  <div aria-live="polite" class="theme-notes">
+    <article class="detail" id="project0">
+      <h3>{% if ja %}もう一人の自分と、運動習慣を振り返る{% else %}Watching a digital counterpart build an exercise habit{% endif %}</h3>
+      <p>{% if ja %}運動が長続きしないとき、自分に似た分身が工夫したり失敗したりする姿を見たら、何に気づくでしょうか。分身の声や顔、動作を変え、本人が自分で方法を選べる条件を探ります。{% else %}If an exercise routine stalls, seeing a counterpart struggle or try a new approach may prompt a change. We vary its voice, face and movements to study how people choose what to try next.{% endif %}</p>
+      <a class="link" href="{{ page.projects[0][3] }}">{% if ja %}SeMT公式サイト{% else %}Visit SeMT{% endif %} ↗</a>
+      <a class="link" href="{{ root }}research/?paper=InamuraAvatar2022">{% if ja %}アバターと自分らしさ{% else %}Study of self-avatars{% endif %} →</a>
+    </article>
+    <article class="detail" id="project1">
+      <h3>{% if ja %}こしょうの瓶はどこ？{% else %}How would you tell someone where to find the pepper?{% endif %}</h3>
+      <p>{% if ja %}Human Navigationでは、生活支援ロボットHSRが案内役です。人はVRの中で、ロボットの説明や指差しを手掛かりに、棚から指定された物を探し出します。{% else %}In Human Navigation, a person wearing a VR headset searches a kitchen shelf. Toyota’s Human Support Robot gives directions and points, letting us compare which combinations of words and gestures work best.{% endif %}</p>
+      <a class="link" href="{{ page.projects[3][3] }}">{% if ja %}SIGVerseの論文{% else %}Platform paper{% endif %} ↗</a>
+      <a class="link" href="{{ root }}research/?topic=vr">{% if ja %}VR関連研究{% else %}VR studies{% endif %} →</a>
+    </article>
+    <article class="detail" id="project2">
+      <h3>{% if ja %}ロボットの案内は、どれくらい分かりやすいか。{% else %}Did the robot make the task easy to follow?{% endif %}</h3>
+      <p>{% if ja %}同じ課題に成功しても、人が何度も立ち止まったり、説明を聞き返したりする場合があります。競技中の人とロボットの行動記録を使い、案内の質を測る方法を研究しています。{% else %}Two robots can finish the same task even if one leaves people pausing or asking for directions again. We study how competition logs can reveal these differences in the quality of assistance.{% endif %}</p>
+      <a class="link" href="{{ page.projects[4][3] }}">{% if ja %}競技公式サイト{% else %}Competition site{% endif %} ↗</a>
+      <a class="link" href="{{ root }}research/?topic=cup">{% if ja %}競技関連研究{% else %}Competition studies{% endif %} →</a>
+    </article>
+    <article class="detail" id="project3">
+      <h3>{% if ja %}人間の主体性と自己効力感を支えるAI・ロボット{% else %}AI and robotics for human agency and self-efficacy{% endif %}</h3>
+      <div class="goals">
+        <div>
+          <img src="/images/kendama.webp" loading="lazy" alt="{% if ja %}VRけん玉を練習する様子{% else %}Practicing kendama with a VR headset{% endif %}">
+          <span class="tag">Moonshot Goal 3</span>
+          <h4>{% if ja %}「自分にもできる」を育てる{% else %}Building the confidence to try again{% endif %}</h4>
+          <p>{% if ja %}VRけん玉でお手本の上手さや課題の難しさを変え、「自分でできた」という経験が次の挑戦にどうつながるかを調べます。{% else %}In VR kendama, we change the difficulty and the skill of a demonstrator to study when a successful attempt gives people confidence to try again.{% endif %}</p>
+          <a class="link" href="{{ page.projects[1][3] }}">{% if ja %}成功体験マネージャー{% else %}Project overview{% endif %} ↗</a>
+          <a class="link" href="{{ root }}research/?paper=InamuraKendama2025">{% if ja %}VRけん玉の研究{% else %}Kendama study{% endif %} →</a>
+          <small class="credit">Inamura, Takahashi &amp; Nagata · <a href="https://doi.org/10.20965/jrm.2025.p0614">JRM 2025, Fig. 1</a> · © Fuji Technology Press Ltd. · <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a></small>
+        </div>
+        <div>
+          <img src="/images/vr.jpg" loading="lazy" alt="{% if ja %}VRの歩行装置で仮想旅行を体験する参加者{% else %}A participant exploring a virtual destination on a VR treadmill{% endif %}">
+          <span class="tag">Moonshot Goal 9</span>
+          <h4>{% if ja %}自分から「やってみたい」と思うとき{% else %}Choosing what to explore{% endif %}</h4>
+          <p>{% if ja %}仮想旅行でどこを歩き、何を撮るかを自分で選ぶ。そうした行動と、場所の記憶や旅の喜び、次に挑戦したいという気持ちの関係を調べます。{% else %}On a virtual trip, people decide where to walk and what to photograph. We study how these choices relate to memory, enjoyment and the desire to explore further.{% endif %}</p>
+          <a class="link" href="{{ page.projects[2][3] }}">{% if ja %}JSTの研究成果{% else %}JST research report{% endif %} ↗</a>
+          <a class="link" href="https://wellbeing-agency.jp/">{% if ja %}プロジェクト公式サイト{% else %}Project website{% endif %} ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+{% assign featured = 'InamuraICDL2026,InamuraROMAN2026,InamuraKendama2025,InamuraRetail2025,Mizuchi2023,Inamura2021' | split: ',' %}
+<section class="home-section highlights-papers">
+  <div class="heading">
+    <h2>{% if ja %}最近の研究と論文{% else %}Selected recent papers{% endif %}</h2>
+    <a class="link" href="{{ root }}publications/">{% if ja %}代表論文 {{ site.data.research.papers | size }} 件{% else %}All selected publications{% endif %} →</a>
+  </div>
+  <div class="paper-grid">
+    {% for key in featured %}
+    {% assign paper = site.data.research.papers | where: 'key', key | first %}
+    {% assign frame = paper.media[0] %}
+    {% assign blurb = page.briefs[key] %}
+    <article class="paper-card">
+      <a href="{{ root }}research/?paper={{ paper.key }}" class="paper-cover">
+        <img src="/images/{{ frame.file }}.webp" alt="{{ frame[page.lang] | escape }}" loading="lazy" decoding="async">
+      </a>
+      <div class="paper-content">
+        <div class="label">{{ paper.short | escape }} · {{ paper.year }}</div>
+        <h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
+        <p class="byline" lang="en">{{ paper.authors | escape | replace: 'Tetsunari Inamura', '<strong>Tetsunari Inamura</strong>' }}</p>
+        <p class="brief">{{ blurb | escape }}</p>
+        {% if frame.license %}<small class="credit"><a href="https://doi.org/{{ paper.doi }}">{{ frame.source | escape }}</a>{% if frame.license == 'by-nd' %} · © Fuji Technology Press Ltd.{% endif %} · <a href="https://creativecommons.org/licenses/{{ frame.license }}/4.0/">CC {% if frame.license == 'by-nd' %}BY-ND{% else %}BY{% endif %} 4.0</a></small>{% endif %}
+        <div class="paper-actions">
+          <a href="https://doi.org/{{ paper.doi }}">DOI ↗</a>
+          <a href="{{ root }}research/?paper={{ paper.key }}">{% if ja %}研究紹介{% else %}Study{% endif %} →</a>
+          <a href="{{ root }}publications/?paper={{ paper.key }}">{% if ja %}書誌情報{% else %}Citation{% endif %} →</a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <details class="key-papers">
+    <summary>{% if ja %}研究の原点から現在までの代表論文5件{% else %}Five key publications from 2004 to 2026{% endif %}</summary>
+    {% assign selected = 'Inamura2004,Inamura2021,InamuraKendama2025,InamuraROMAN2026,InamuraICDL2026' | split: ',' %}
+    {% for key in selected %}
+    {% assign paper = site.data.research.papers | where: 'key', key | first %}
+    <article lang="en">
+      <span class="year">{{ paper.year }}</span>
+      <div><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }} ↗</a>
+      <p>{{ paper.authors | escape }} · {{ paper.venue | escape }}</p></div>
+    </article>
+    {% endfor %}
+    <a class="link" href="/publications.bib" download>{% if ja %}代表論文全件の{% else %}All selected papers · {% endif %}BibTeX ↓</a>
+  </details>
+</section>
+<section class="home-section project-list">
+  <div class="heading"><h2>{% if ja %}研究プロジェクト{% else %}Research projects{% endif %}</h2></div>
+  {% for project in page.projects %}
+  <a class="project-line" href="{{ project[3] }}">
+    <strong>{{ project[0] | escape }}</strong>
+    <span>{{ project[1] | escape }}</span>
+    <small>{{ project[2] | escape }}</small><span aria-hidden="true">↗</span>
+  </a>
+  {% endfor %}
+</section>
+<section class="home-section home-journey">
+  <div class="heading"><h2>{% if ja %}研究の歩み{% else %}Research journey{% endif %}</h2>
+    <a class="link" href="{{ root }}journey/">{% if ja %}年表と論文を見る{% else %}Full timeline and papers{% endif %} →</a>
+  </div>
+  <div class="history-strip">
+    {% for step in page.milestones %}
+    <a href="{{ root }}journey/">
+      <img loading="lazy" decoding="async" src="/images/{{ step[1] }}" alt="">
+      <span class="year">{{ step[0] }}</span>
+      <strong>{{ step[2] | escape }}</strong>
+    </a>
+    {% endfor %}
+  </div>
+  <small class="credit">VR kendama · Inamura, Takahashi &amp; Nagata · <a href="https://doi.org/10.20965/jrm.2025.p0614">JRM 2025, Fig. 1</a> · © Fuji Technology Press Ltd. · <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a></small>
+</section>
+<section class="home-section roles">
+  <div class="heading"><h2>{% if ja %}学会・競技会での活動{% else %}Professional activities{% endif %}</h2>
+    <a class="link" href="{{ root }}cv/">{% if ja %}略歴・CV{% else %}View CV{% endif %} →</a>
+  </div>
+  {% for role in page.service %}
+  <a href="{{ role[2] }}"><strong>{{ role[0] | escape }}</strong><span>{{ role[1] | escape }} ↗</span></a>
+  {% endfor %}
+</section>
