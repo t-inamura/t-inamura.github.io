@@ -34,10 +34,47 @@ layout: default
     {% assign story = event[page.lang] %}
     <article>
       <time datetime="{{ event.year }}">{{ event.year }}</time>
-      <div><h2>{{ story.title | escape }}</h2><p>{{ story.body | escape }}</p>
-      <div class="sources">{% for ref in event.links %}
-        <a class="link" href="{% if ja %}{{ ref[1] | replace: '/en/research/', '/ja/research/' }}{% else %}{{ ref[1] }}{% endif %}">{{ ref[0] | escape }} ↗</a>
-      {% endfor %}</div></div>
+      <div class="milestone">
+        <h2>{{ story.title | escape }}</h2>
+        <div class="study-media">
+          {% for visual in event.visuals %}
+            {% assign frame = visual %}
+            {% if visual.study %}
+              {% assign study = site.data.research.papers | where: "key", visual.study | first %}
+              {% assign frame = study.media[0] %}
+            {% endif %}
+            {% capture picture %}/images/{% if visual.study %}{{ frame.file }}.webp{% else %}{{ visual.src }}{% endif %}{% endcapture %}
+            <figure>
+              <a class="study-photo" href="{{ picture }}" aria-label="{% if ja %}拡大{% else %}Enlarge{% endif %} · {{ frame[page.lang] | escape }}">
+                <img src="{{ picture }}" alt="{{ frame[page.lang] | escape }}" loading="lazy" decoding="async">
+                <span aria-hidden="true">{% if event.visuals.size > 1 %}{{ forloop.index }} / {{ event.visuals.size }} · {% endif %}{% if ja %}拡大{% else %}Enlarge{% endif %}</span>
+              </a>
+              <figcaption>
+                <span class="photo-description">{{ frame[page.lang] | escape }}</span>
+                <span class="photo-source">{% if frame.url %}<a href="{{ frame.url }}">{{ frame.source | escape }} ↗</a>{% elsif frame.paper %}<a href="https://doi.org/{{ study.doi }}">{{ frame.source | escape }} ↗</a>{% else %}{{ frame.source | escape }}{% endif %}{% if frame.license %} · <a href="https://creativecommons.org/licenses/{{ frame.license }}/4.0/">CC {% if frame.license == 'by-nd' %}BY-ND{% else %}BY{% endif %} 4.0</a>{% endif %}</span>
+                {% if frame.license %}<span class="photo-credit">{{ study.authors | escape }} ({{ study.year }}). {{ study.title | escape }}.{% if frame.license == 'by-nd' %} © Fuji Technology Press Ltd.{% endif %}</span>{% endif %}
+              </figcaption>
+            </figure>
+          {% endfor %}
+        </div>
+        <div class="milestone-copy">
+          <p>{{ story.body | escape }}</p>
+          <div class="sources">
+            <span>{% if ja %}代表論文{% elsif event.papers.size > 1 %}Papers{% else %}Paper{% endif %}</span>
+            {% for ref in event.papers %}
+              <a class="link" href="{% if ja and ref.ja_url %}{{ ref.ja_url }}{% else %}{{ ref.url }}{% endif %}" title="{{ ref.title | escape }}">{{ ref.label | escape }} ↗</a>
+            {% endfor %}
+          </div>
+          {% if event.links.size > 0 %}
+          <div class="sources records">
+            <span>{% if ja %}関連資料{% else %}Related{% endif %}</span>
+            {% for ref in event.links %}
+              <a href="{% if ja %}{{ ref[1] | replace: '/en/research/', '/ja/research/' }}{% else %}{{ ref[1] }}{% endif %}">{{ ref[0] | escape }} ↗</a>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </div>
     </article>
   {% endfor %}
   {% if ja %}<div class="outlook"><div class="label">これからの研究 &nbsp;/&nbsp; Embodied AI</div><h3>どこまで手を貸し、いつ見守るか。</h3><p>例えば、片付けの途中で手を止めた人に、ロボットが置き場所を示すのか、代わりに運ぶのか、少し待つのか。目の前の作業と、その人が次に一人で取り組む場面の両方を見据えて、支援のあり方を考えます。</p></div>{% else %}<div class="outlook"><div class="label">Looking ahead &nbsp;/&nbsp; Embodied AI</div><h3>When should a robot step back?</h3><p>A robot may finish a task quickly by taking over. I want to design assistance that also helps a person approach the same task independently the next time. This connects the study of embodied AI with the study of human agency.</p></div>{% endif %}
@@ -93,7 +130,8 @@ layout: default
   </div>
   <a class="link more" href="https://researchmap.jp/inamura">{% if ja %}researchmapで業績を見る{% else %}More publications on researchmap{% endif %} ↗</a>
 </section>
-{% if gallery %}
+{% endif %}
+{% if gallery or page.section == 'journey' %}
 <dialog class="viewer" aria-label="{% if ja %}研究画像の拡大表示{% else %}Research image viewer{% endif %}">
   <div class="viewer-controls">
     <button type="button" data-step="-1">{% if ja %}前の画像{% else %}Previous{% endif %}</button>
@@ -103,5 +141,4 @@ layout: default
   </div>
   <figure aria-live="polite"></figure>
 </dialog>
-{% endif %}
 {% endif %}
