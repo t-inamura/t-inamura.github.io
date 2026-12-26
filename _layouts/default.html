@@ -1,13 +1,17 @@
 <!doctype html>
 <html lang="{{ page.lang }}">
 <head>
+{% assign route = '' %}
+{% unless page.section == 'home' %}{% assign route = page.section | append: '/' %}{% endunless %}
+{% assign root = '/' %}
+{% if page.lang == 'ja' %}{% assign root = '/ja/' %}{% endif %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ page.title }} | Tamagawa University</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="https://t-inamura.github.io{{ page.url }}">
-<link rel="alternate" hreflang="ja" href="https://t-inamura.github.io/ja/">
-<link rel="alternate" hreflang="en" href="https://t-inamura.github.io/">
+<link rel="alternate" hreflang="ja" href="https://t-inamura.github.io/ja/{{ route }}">
+<link rel="alternate" hreflang="en" href="https://t-inamura.github.io/{{ route }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description | escape }}">
 <meta property="og:image" content="https://t-inamura.github.io/images/robot.jpg">
@@ -19,42 +23,29 @@
 {% if page.lang == 'ja' %}{% assign ja = true %}{% else %}{% assign ja = false %}{% endif %}
 <div class="wrap">
 <header>
-<a class="brand" href="#top">
+<a class="brand" href="{{ root }}">
 <svg width="38" height="36" viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><circle cx="12" cy="11" r="6"/><path d="M2 35v-4a10 10 0 0 1 20 0v4M22 35v-4a10 10 0 0 1 20 0v4"/><rect x="25" y="5" width="14" height="12" rx="4"/><path d="M32 5V1M29 10v3m6-3v3"/></svg>
 Tetsunari Inamura</a>
-<nav>
-<a href="#research">{% if ja %}研究{% else %}Research{% endif %}</a>
-<a href="#journey">{% if ja %}研究の歩み{% else %}Journey{% endif %}</a>
-<a href="#papers">{% if ja %}代表論文{% else %}Publications{% endif %}</a>
-<a href="#cv">CV</a>
-<a href="#service">{% if ja %}学会活動{% else %}Service{% endif %}</a>
+<nav aria-label="{% if ja %}メインメニュー{% else %}Main{% endif %}">
+<a href="{{ root }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{% if ja %}ホーム{% else %}Home{% endif %}</a>
+<a href="{{ root }}research/"{% if page.section == 'research' %} aria-current="page"{% endif %}>{% if ja %}研究{% else %}Research{% endif %}</a>
+<a href="{{ root }}journey/"{% if page.section == 'journey' %} aria-current="page"{% endif %}>{% if ja %}研究の歩み{% else %}Journey{% endif %}</a>
+<a href="{{ root }}publications/"{% if page.section == 'publications' %} aria-current="page"{% endif %}>{% if ja %}代表論文{% else %}Publications{% endif %}</a>
+<a href="{{ root }}cv/"{% if page.section == 'cv' %} aria-current="page"{% endif %}>{% if ja %}CV{% else %}CV{% endif %}</a>
 </nav>
-{% if ja %}<a class="lang" href="/" lang="en">English</a>{% else %}<a class="lang" href="/ja/" lang="ja">日本語</a>{% endif %}
+{% if ja %}<a class="lang" href="/{{ route }}" lang="en">English</a>{% else %}<a class="lang" href="/ja/{{ route }}" lang="ja">日本語</a>{% endif %}
 </header>
 <main>
+{% if page.section == 'home' %}
 <div class="mast">
 <div class="label">Tamagawa University &nbsp; / &nbsp; Brain Science Institute</div>
 <h1>Tetsunari Inamura</h1>
 <div class="subtitle">{% if ja %}稲邑 哲也　｜　玉川大学 脳科学研究所 教授{% else %}Professor, Brain Science Institute &nbsp; · &nbsp; 稲邑 哲也{% endif %}</div>
 <p>{{ page.description }}</p>
-<div class="buttons"><a class="primary" href="#cv">{% if ja %}略歴・CV{% else %}View CV{% endif %} &nbsp;↓</a><a class="link" href="#journey">{% if ja %}研究の歩み{% else %}Research journey{% endif %} &nbsp;↓</a></div>
+<div class="buttons"><a class="primary" href="{{ root }}cv/">{% if ja %}略歴・CV{% else %}View CV{% endif %} &nbsp;→</a><a class="link" href="{{ root }}research/">{% if ja %}研究一覧{% else %}Explore research{% endif %} &nbsp;→</a></div>
 </div>
+{% endif %}
 {{ content }}
-<section id="cv">
-<div class="heading"><h2>{% if ja %}略歴・CV{% else %}Curriculum vitae{% endif %}</h2><a class="link" href="/cv/inamura.pdf">{% if ja %}英文略歴{% else %}Short CV{% endif %} (PDF) ↓</a></div>
-<div class="cvgrid">
-<div class="person"><img src="/images/profile.jpg" alt="{% if ja %}稲邑哲也{% else %}Tetsunari Inamura{% endif %}" width="128" height="128" loading="lazy">
-<h3>{% if ja %}稲邑 哲也　博士（工学）{% else %}Tetsunari Inamura, Ph.D.{% endif %}</h3>
-<p>{% if ja %}玉川大学 脳科学研究所<br>先端知能・ロボット研究センター主任{% else %}Head, Advanced Intelligence &amp; Robotics Research Center<br>Brain Science Institute, Tamagawa University{% endif %}</p>
-<a class="link" href="{% if ja %}https://www.tamagawa.jp/research/brain/researcher.html{% else %}https://www.tamagawa.jp/research/brain_e/aibot.html{% endif %}">{% if ja %}玉川大学{% else %}Tamagawa University{% endif %} ↗</a>
-</div>
-<div>{% for row in site.data.cv.positions %}
-<div class="entry"><span class="year">{{ row[0] }}</span><div><strong>{% if ja %}{{ row[2] | escape }}{% else %}{{ row[1] | escape }}{% endif %}</strong>
-<p>{% if ja %}{{ row[4] | escape }}{% else %}{{ row[3] | escape }}{% endif %}</p></div></div>
-{% endfor %}</div></div></section>
-<section id="service"><h2>{% if ja %}研究代表・学会活動{% else %}Leadership and service{% endif %}</h2>
-{% for item in site.data.cv.service %}<a class="service" href="{% if ja %}{{ item[3] }}{% else %}{{ item[2] }}{% endif %}">{% if ja %}{{ item[1] | escape }}{% else %}{{ item[0] | escape }}{% endif %} <span>↗</span></a>{% endfor %}
-</section>
 </main>
 <footer><span>© Tetsunari Inamura</span><a href="https://researchmap.jp/inamura">researchmap ↗</a><a href="https://orcid.org/0000-0002-0028-6438">ORCID ↗</a><a href="https://github.com/t-inamura">GitHub ↗</a><a href="#top">{% if ja %}先頭へ{% else %}Top{% endif %} ↑</a></footer>
 </div></body></html>
