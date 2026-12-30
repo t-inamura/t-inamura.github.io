@@ -220,13 +220,14 @@ body:has(.viewer[open]){overflow:hidden}
 .project-line,.roles>a{display:grid;align-items:center;gap:18px;grid-template-columns:23% 1fr 23% auto;padding:15px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55}
 .project-line span,.roles>a span{color:var(--muted);font-size:14px}
 .project-line small,.project-line span:last-child{font-size:13px;color:var(--green)}
-.project-line small{text-align:right}
+.project-line small{text-align:right;text-wrap:balance}
 .history-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .history-strip img{width:100%;aspect-ratio:1.5;object-fit:contain;border-radius:10px;background:#f0f4f3}
 .history-strip .year{margin-top:12px;display:block}
 .history-strip strong{font-size:15px;font-weight:600;line-height:1.4}
 .roles>a{grid-template-columns:1fr 1fr}
 .roles>a span{text-align:right;color:var(--green)}
+.roles>a span,.service{white-space:pre-line}
 @media(max-width:1000px){
   .profile-intro{column-gap:4%}
   .paper-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
