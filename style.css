@@ -202,6 +202,11 @@ body:has(.viewer[open]){overflow:hidden}
 .credit{display:block;font-size:11px;color:var(--muted);line-height:1.5;margin-top:10px}
 .credit a{text-decoration:underline;text-underline-offset:2px}
 .paper-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 20px}
+@media(min-width:701px){
+  .paper-grid>.paper-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:44% minmax(0,1fr)}
+  .paper-grid>.paper-card:first-child .paper-cover{display:grid;align-items:center;background:white;padding:12px}
+  .paper-grid>.paper-card:first-child img{aspect-ratio:auto}
+}
 .paper-cover{display:block;width:100%;background:#f0f5f4}
 .paper-cover img{width:100%;aspect-ratio:16/9;object-fit:contain}
 .paper-cover:focus-visible{outline-offset:-4px}
