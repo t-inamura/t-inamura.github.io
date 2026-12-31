@@ -18,6 +18,18 @@ topics:
     ja: "認知・学習"
     en: "Cognition & learning"
 papers:
+  - key: "InamuraSeMT2026"
+    year: "2026"
+    area: "learning"
+    short: "Frontiers in Artificial Intelligence"
+    title: "Self-mirroring twins: reframing persuasive technology through adjustable self–other boundaries for metacognitive behavior change"
+    authors: "Tetsunari Inamura, Takato Horii, Shingo Shimoda, Makoto Kureha, Minoru Asada"
+    venue: "Frontiers in Artificial Intelligence, 9, 1982916"
+    doi: "10.3389/frai.2026.1982916"
+    media:
+      - {"file":"semt-frontiers2026","ja":"物体のデジタルツイン、人のデジタルツイン、対話を通じて自分の行動を振り返るSelf-Mirroring Twinsの比較。","en":"Digital twins of objects and people compared with Self-Mirroring Twins, which invite users to reflect on their own behavior.","source":"Inamura et al. · Frontiers in Artificial Intelligence 2026 · Fig. 1","license":"by","paper":true}
+    ja: {"question":"分身にかけた言葉を、自分にも生かせるか。","summary":"自分の特徴を一部残しながら、行動の一部を変えた対話相手をSelf-Mirroring Twins（SeMT）と呼びます。分身の行動をどれだけ変えたかと、その行動を本人がどれだけ自分のこととして受け止めるかを区別し、分身への助言を自分の行動に生かせる条件について仮説を立てました。"}
+    en: {"question":"Would you take the advice you give your digital twin?","summary":"A Self-Mirroring Twin (SeMT) keeps some of your traits while changing how it acts. We distinguish how much its behavior changes from how personally relevant it feels to you. We propose testable hypotheses about when you might apply advice you give the twin to your own life."}
   - key: "InamuraICDL2026"
     year: "2026"
     area: "learning"
