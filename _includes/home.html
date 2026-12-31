@@ -21,6 +21,7 @@
       <h3>{% if ja %}もう一人の自分と、運動習慣を振り返る{% else %}Watching a digital counterpart build an exercise habit{% endif %}</h3>
       <p>{% if ja %}運動が長続きしないとき、自分に似た分身が工夫したり失敗したりする姿を見たら、何に気づくでしょうか。分身の声や顔、動作を変え、本人が自分で方法を選べる条件を探ります。{% else %}If an exercise routine stalls, seeing a counterpart struggle or try a new approach may prompt a change. We vary its voice, face and movements to study how people choose what to try next.{% endif %}</p>
       <a class="link" href="{{ page.projects[0][3] }}">{% if ja %}SeMT公式サイト{% else %}Visit SeMT{% endif %} ↗</a>
+      <a class="link" href="https://doi.org/10.3389/frai.2026.1982916">{% if ja %}SeMTの論文{% else %}SeMT paper{% endif %} ↗</a>
       <a class="link" href="{{ root }}research/?paper=InamuraAvatar2022">{% if ja %}アバターと自分らしさ{% else %}Study of self-avatars{% endif %} →</a>
     </article>
     <article class="detail" id="project1">
@@ -59,7 +60,7 @@
     </article>
   </div>
 </section>
-{% assign featured = 'InamuraICDL2026,InamuraROMAN2026,InamuraKendama2025,InamuraRetail2025,Mizuchi2023,Inamura2021' | split: ',' %}
+{% assign featured = 'InamuraSeMT2026,InamuraICDL2026,InamuraROMAN2026,InamuraKendama2025,InamuraRetail2025,Mizuchi2023,Inamura2021' | split: ',' %}
 <section class="home-section highlights-papers">
   <div class="heading">
     <h2>{% if ja %}最近の研究と論文{% else %}Selected recent papers{% endif %}</h2>
@@ -90,8 +91,8 @@
     {% endfor %}
   </div>
   <details class="key-papers">
-    <summary>{% if ja %}研究の原点から現在までの代表論文5件{% else %}Five key publications from 2004 to 2026{% endif %}</summary>
-    {% assign selected = 'Inamura2004,Inamura2021,InamuraKendama2025,InamuraROMAN2026,InamuraICDL2026' | split: ',' %}
+    <summary>{% if ja %}研究の原点から現在までの代表論文6件{% else %}Six key publications from 2004 to 2026{% endif %}</summary>
+    {% assign selected = 'Inamura2004,Inamura2021,InamuraKendama2025,InamuraROMAN2026,InamuraICDL2026,InamuraSeMT2026' | split: ',' %}
     {% for key in selected %}
     {% assign paper = site.data.research.papers | where: 'key', key | first %}
     <article lang="en">
